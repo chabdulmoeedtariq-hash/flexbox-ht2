@@ -2,17 +2,21 @@
     margin: 0px;
     padding: 0px;
     font-family: Arial, Helvetica, sans-serif;
+
 }
 
 .header {
-    background: blue;
+    background: rgb(52, 52, 97);
     color: white;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    height: 4rem;
 }
 
 .header h1 {
     font-size: 20px;
+    padding: 1rem;
 }
 
 .header ul {
@@ -28,7 +32,16 @@ a {
     color: white;
     padding: 10px;
 }
-
+@media (min-width:400px){
+    .icon{
+        display: none;
+    }
+}
+@media (max-width:400px){
+    li{
+        display: none;
+    }
+}
 .explore {
     display: flex;
     justify-content: center;
@@ -41,11 +54,16 @@ a {
 .explore-box {
     background: grey;
     color: white;
+    background-image: url(./img/moun.jpg);
     display: flex;
     flex-direction: column;
     padding: 30px;
+    justify-content: center;
+    align-items: center;
     border-radius: 5px;
+    width: 50%;
 }
+
 
 .explore-box p {
     padding-top: 10px;
@@ -55,6 +73,8 @@ a {
 .explore-box button {
     background: yellow;
     border-radius: 5px;
+    width: 60%;
+    padding: 10px;
 
 }
 
@@ -74,84 +94,106 @@ a {
     gap: 20px;
     justify-content: center;
     margin-bottom: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
 
 }
 
-.box-1{
-     border: 1px solid white;
-    box-shadow: 0px 0px 1px;
+.box-1 {
+    border: 1px solid grey;
+    box-shadow: 0 0 10px grey;
     border-radius: 5px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     padding: 10px;
+    height: 20rem;
+    width: 15rem;
 }
-.box-1 span{
+
+.box-1 span {
     color: blue;
 }
-.box-1 p{
+
+.box-1 p {
     padding-bottom: 10px;
 }
 
-.box-2{
-     border: 1px solid white;
-    box-shadow: 0px 0px 1px;
+.box-2 {
+    border: 1px solid grey;
+    box-shadow: 0px 0px 10px grey;
     border-radius: 5px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     padding: 10px;
+    height: 20rem;
+    width: 15rem;
 }
-.box-2 span{
+
+.box-2 span {
     color: blue;
 }
-.box-2 p{
+
+.box-2 p {
     padding-bottom: 10px;
 }
 
-.box-3{
-    border: 1px solid white;
-    box-shadow: 0px 0px 1px;
+.box-3 {
+    border: 1px solid grey;
+    box-shadow: 0px 0px 10px grey;
     border-radius: 5px;
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 10px;
+    height: 20rem;
+    width: 15rem;
 }
-.box-3 span{
+
+.box-3 span {
     color: blue;
 }
+
 .box-1 img,
 .box-2 img,
 .box-3 img {
     border-radius: 5px;
 }
-.box-3 p{
+
+.box-3 p {
     padding-bottom: 10px;
 }
 
-.box-1 h2{
+.box-1 h2 {
     font-size: 20px;
     padding: 20px;
 }
-.box-2 h2{
+
+.box-2 h2 {
     font-size: 20px;
     padding: 20px;
 }
-.box-3 h2{
+
+.box-3 h2 {
     font-size: 20px;
     padding: 20px;
 
 }
 
-.hero{
+.hero {
     padding: 70px;
 }
+
 .hero h2 {
     text-align: center;
-   
+
 }
-.hero, .customer{
+
+.hero,
+.customer {
     background: lightblue;
     margin: 0px;
 }
@@ -159,11 +201,14 @@ a {
 .customer {
     /* background: lightblue; */
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
     align-items: center;
     padding-bottom: 30px;
-   
+    width: 100%;
+    height: 100%;
+
 }
 
 .customer-1,
@@ -171,14 +216,15 @@ a {
     background: white;
     border: 1px solid white;
     box-shadow: 0px 0px 1px;
-    width: 300px;
-    height: 200px;
+    width: 15rem;
+    height: 15rem;
     border-radius: 5px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
+    margin-right: 1rem;
+    margin-left: 1rem;
 }
 
 .customer-1 img,
@@ -187,18 +233,22 @@ a {
     width: 70px;
     height: 70px;
 }
-.customer-1 p{
+
+.customer-1 p {
     padding: 10px;
     text-align: center;
 }
-.customer-2 p{
+
+.customer-2 p {
     padding: 10px;
     text-align: center;
 }
-.customer-1 h2{
+
+.customer-1 h2 {
     font-size: 15px;
 }
-.customer-2 h2{
+
+.customer-2 h2 {
     font-size: 15px;
 }
 
