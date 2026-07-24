@@ -5,6 +5,10 @@
 
 }
 
+#menu-toggle {
+    display: none;
+}
+
 .header {
     background: rgb(52, 52, 97);
     color: white;
@@ -32,16 +36,28 @@ a {
     color: white;
     padding: 10px;
 }
-@media (min-width:400px){
-    .icon{
+
+
+@media (min-width:400px) {
+    .icon {
         display: none;
     }
 }
-@media (max-width:400px){
-    li{
+
+@media (max-width:400px) {
+    .nav {
         display: none;
     }
+    .nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #menu-toggle:checked~.nav {
+        display: block;
+    }
 }
+
 .explore {
     display: flex;
     justify-content: center;
@@ -78,6 +94,10 @@ a {
 
 }
 
+.explore-box button:hover {
+    background-color: rgb(52, 52, 97);
+}
+
 .service {
     color: blue;
     text-align: center;
@@ -112,6 +132,11 @@ a {
     width: 15rem;
 }
 
+.box-1:hover {
+    background-color: rgb(52, 52, 97);
+    color: white;
+}
+
 .box-1 span {
     color: blue;
 }
@@ -134,6 +159,11 @@ a {
     width: 15rem;
 }
 
+.box-2:hover {
+    background-color: rgb(52, 52, 97);
+    color: white;
+}
+
 .box-2 span {
     color: blue;
 }
@@ -154,6 +184,32 @@ a {
     padding: 10px;
     height: 20rem;
     width: 15rem;
+}
+
+@media (max-width:400px) {
+    .box-3 {
+        height: 18rem;
+        width: 14rem;
+    }
+
+    .box-3 p {
+        padding-bottom: 5px;
+    }
+
+    .box-2 {
+        height: 18rem;
+        width: 14rem;
+    }
+
+    .box-1 {
+        height: 18rem;
+        width: 14rem;
+    }
+}
+
+.box-3:hover {
+    background-color: rgb(52, 52, 97);
+    color: white;
 }
 
 .box-3 span {
@@ -231,6 +287,16 @@ a {
     margin-left: 1rem;
 }
 
+.customer-1:hover {
+    background-color: grey;
+    color: white;
+}
+
+.customer-2:hover {
+    background-color: grey;
+    color: white;
+}
+
 .customer-1 img,
 .customer-2 img {
     border-radius: 50%;
@@ -268,4 +334,8 @@ a {
 .footer a {
     color: yellow;
 
+}
+
+.footer a:hover {
+    color: rgb(26, 188, 26);
 }
